@@ -1,0 +1,15 @@
+def jigar_ka_tukda():
+    gautam = {
+        "Name": "Gautam",
+        "Title": "Jigar Ka Tukda",
+        "Role": "Best Friend & Brother",
+        "Loyalty": "100%",
+        "Always_There": True
+    }
+
+    print(f"--- Tribute to {gautam['Name']} ---")
+    for key, value in gautam.items():
+        print(f"{key:12}: {value}")
+
+if __name__ == "__main__":
+    jigar_ka_tukda()
