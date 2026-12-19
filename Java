@@ -1,0 +1,14 @@
+public class GautamBond {
+    private final String name = "Gautam";
+    private final String status = "Jigar Ka Tukda";
+
+    public void celebrateFriendship() {
+        System.out.println("Best Friend: " + name);
+        System.out.println("Bond Type:   " + status);
+        System.out.println("Message:     Always got each other's back!");
+    }
+
+    public static void main(String[] args) {
+        new GautamBond().celebrateFriendship();
+    }
+}
